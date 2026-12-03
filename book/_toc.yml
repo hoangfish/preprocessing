@@ -1,5 +1,5 @@
 format: jb-book
 root: index
 chapters:
-  - file: 03_ts_features_forecast
-    title: "Chuỗi thời gian 3 – Đặc trưng, dị thường, dự báo, Granger"
+  - file: 06_text_eda
+    title: "Văn bản 1 – EDA"

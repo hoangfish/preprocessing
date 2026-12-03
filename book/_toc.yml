@@ -1,0 +1,5 @@
+format: jb-book
+root: index
+chapters:
+  - file: report
+    title: "Báo cáo: phân tích so sánh và thảo luận"

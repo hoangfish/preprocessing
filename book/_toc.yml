@@ -13,3 +13,5 @@ chapters:
     title: "Văn bản 2 – Chuẩn hóa, tokenization, stop words, stemming"
   - file: report
     title: "Báo cáo: phân tích so sánh và thảo luận"
+  - file: 06_text_vectorization
+    title: "Văn bản 3 – Vector hóa và Sentence Transformer"

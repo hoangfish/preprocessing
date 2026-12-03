@@ -1,5 +1,15 @@
 format: jb-book
 root: index
 chapters:
+  - file: 03_ts_eda
+    title: "Chuỗi thời gian 1 – EDA"
+  - file: 03_ts_preprocessing
+    title: "Chuỗi thời gian 2 – Nội suy, tính dừng, phân rã"
+  - file: 03_ts_features_forecast
+    title: "Chuỗi thời gian 3 – Đặc trưng, dị thường, dự báo, Granger"
+  - file: 06_text_eda
+    title: "Văn bản 1 – EDA"
   - file: 06_text_preprocessing
     title: "Văn bản 2 – Chuẩn hóa, tokenization, stop words, stemming"
+  - file: report
+    title: "Báo cáo: phân tích so sánh và thảo luận"

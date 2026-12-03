@@ -1,5 +1,5 @@
 format: jb-book
 root: index
 chapters:
-  - file: 06_text_eda
-    title: "Văn bản 1 – EDA"
+  - file: 06_text_preprocessing
+    title: "Văn bản 2 – Chuẩn hóa, tokenization, stop words, stemming"
